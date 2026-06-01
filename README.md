@@ -51,8 +51,8 @@ catalyst-landing-page-clone/
 │   └── style.css
 │
 ├── assets/
-│   ├── images/
-│   └── icons/
+│   └──images/
+│   
 ```
 
 ## How to Run
