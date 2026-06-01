@@ -84,3 +84,4 @@ Amaresh
 
 Completed as a frontend internship task using HTML, CSS, and Bootstrap 5.
 ## live Demo
+https://amareshpaithacs.github.io/catalyst-landing-page-demo/
